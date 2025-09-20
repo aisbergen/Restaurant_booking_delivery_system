@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:53248",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\aisul\\OneDrive\\Рабочий стол\\appointment\\appointment.Server\\..\\appointment.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
