@@ -1,4 +1,4 @@
-using appointment.Server.Services;
+using appointment.Server.Controllers;
 
 var builder = WebApplication.CreateBuilder(args);
 

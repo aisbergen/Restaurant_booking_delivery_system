@@ -41,3 +41,7 @@ p{
 ul{
     list-style-type:none;
 }
+
+.basketBtn{
+    padding:5px;
+}

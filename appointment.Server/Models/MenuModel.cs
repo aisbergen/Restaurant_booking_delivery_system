@@ -1,4 +1,4 @@
-﻿namespace appointment.Server
+﻿namespace appointment.Server.Models
 {
     public class MenuModel
     {

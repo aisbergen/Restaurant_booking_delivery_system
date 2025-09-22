@@ -1,5 +1,5 @@
 ﻿using appointment.Server;
-using appointment.Server.Services;
+using appointment.Server.Controllers;
 using Microsoft.AspNetCore.Mvc;
 
 [ApiController]

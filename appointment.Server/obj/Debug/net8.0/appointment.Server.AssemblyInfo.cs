@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("appointment.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e2e4fcbaa00bb6ed694cc6f201c2d2a87e0b57c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ef9317e711b18183d5b49d6331a3fd326551940")]
 [assembly: System.Reflection.AssemblyProductAttribute("appointment.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("appointment.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

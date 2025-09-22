@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
 
-namespace appointment.Server.Services
+namespace appointment.Server.Controllers
 {
     public interface IApiService
     {
